@@ -1,0 +1,12 @@
+{
+  "districts": 584,
+  "labelled_district_years": 8126,
+  "directed_edges": 3196,
+  "features": 27,
+  "feature_year": 2022,
+  "forecast_year": 2023,
+  "trees": {
+    "homicide": 280,
+    "violent": 299
+  }
+}
