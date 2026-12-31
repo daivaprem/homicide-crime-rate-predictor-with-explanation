@@ -192,7 +192,7 @@ with tab_models:
     g = pd.read_csv(ARTIFACTS / f"shap_global_{target}.csv").head(15)[::-1]
     st.plotly_chart(px.bar(g, x="mean_abs_shap", y=g.feature.map(lambda f: PRETTY.get(f, f)), orientation="h",
                            title="Global importance (mean |SHAP|), final fusion model", labels={"y": "", "mean_abs_shap": "mean |SHAP|"}),
-                    use_container_width=True)
+                    use_container_width="stretch")
 
 with tab_about:
     s = B["summary"]

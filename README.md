@@ -16,8 +16,7 @@ python -m streamlit run app.py     # http://localhost:8501
 python src/prepare_data.py         # a few seconds
 python src/experiments.py          # about 8 minutes on 16 cores; add --summary to only redo the tables
 python src/train.py                # about 30 seconds
-python report/build_slides.py
-python report/build_report.py
+
 ```
 
 ## Main results (homicide)
@@ -35,7 +34,6 @@ python report/build_report.py
 | `src/model_lib.py` | shared features, GCN, XGBoost settings (used by experiments, training and the app) |
 | `src/experiments.py` | 10 models, test years 2009-2014 and 2020-2022, 5 seeds, bootstrap intervals |
 | `src/train.py` | final model, 2023 forecast, SHAP |
-| `report/` | slides and report; `results_data.py` reads every quoted number from `artifacts/` |
 | `old_version/` | the first version. Its results contain errors: do not use or quote them |
 
 ## Data (public copies on GitHub: check against NCRB / Census originals before publishing)
